@@ -13,3 +13,11 @@
 - [Практическая работа № 2](./practice-02/README.md)
 - [Практическая работа № 3](./practice-03/README.md)
 - [Практическая работа № 4](./practice-04/README.md)
+- [Практическая работа № 5](./practice-05/README.md) — Асинхронный JavaScript и HTTP-клиент
+- [Практическая работа № 6](./practice-06/README.md) — Управление задачами через HTTP API
+- [Практическая работа № 7](./practice-07/README.md) — Компоненты и состояние React
+- [Практическая работа № 8](./practice-08/README.md) — React и асинхронная работа с API
+- [Практическая работа № 9](./practice-09/README.md) — HTTP API на Express
+- [Практическая работа № 10](./practice-10/README.md) — Операции записи в Express
+- [Практическая работа № 11](./practice-11/README.md) — Реляционная схема PostgreSQL и SQL-запросы
+- [Практическая работа № 12](./practice-12/README.md) — Подключение API к PostgreSQL
